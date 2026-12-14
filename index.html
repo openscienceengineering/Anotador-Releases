@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anotador · Download</title>
+<meta name="description" content="Baixe o Anotador, da OpenScience.">
+<style>
+  :root {
+    --tinta: #1e2028;
+    --texto: #3d414c;
+    --suave: #6b7080;
+    --linha: #e4e6ec;
+    --fundo: #f6f7f9;
+    --magenta: #d42bc8;
+    --petroleo: #2aa9bc;
+    --petroleo-escuro: #1d7f8e;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--texto);
+    background: #fff;
+  }
+  a { color: var(--petroleo-escuro); }
+  .faixa {
+    height: 6px;
+    background: linear-gradient(90deg, var(--magenta), var(--petroleo));
+  }
+  .conteudo { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 48px 0 8px; text-align: center; }
+  header h1 { margin: 0; font-size: 44px; color: var(--tinta); letter-spacing: -.5px; }
+  header .empresa { margin: 0; color: var(--suave); font-size: 15px; letter-spacing: .08em; text-transform: uppercase; }
+  .chamada {
+    font-size: 20px;
+    color: var(--tinta);
+    max-width: 600px;
+    margin: 24px auto 0;
+  }
+  .download { text-align: center; padding: 32px 0 40px; }
+  .botoes {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .botao {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 250px;
+    padding: 16px 28px;
+    border-radius: 10px;
+    border: 2px solid var(--tinta);
+    background: #fff;
+    color: var(--tinta);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 19px;
+    transition: transform .1s ease, box-shadow .1s ease;
+  }
+  .botao small { font-weight: 400; font-size: 14px; color: var(--suave); }
+  .botao:hover, .botao:focus-visible { transform: translateY(-1px); box-shadow: 0 4px 14px rgba(30,32,40,.15); }
+  .botao.principal { background: var(--tinta); color: #fff; }
+  .botao.principal small { color: #c9ccd6; }
+  .versao { margin-top: 18px; color: var(--suave); font-size: 15px; }
+  .novidade {
+    max-width: 600px;
+    margin: 20px auto 0;
+    padding: 14px 18px;
+    background: var(--fundo);
+    border-left: 4px solid var(--petroleo);
+    border-radius: 6px;
+    text-align: left;
+    font-size: 16px;
+  }
+  .novidade strong { color: var(--tinta); }
+  .novidade[hidden] { display: none; }
+  section { padding: 32px 0; border-top: 1px solid var(--linha); }
+  h2 { color: var(--tinta); font-size: 24px; margin: 0 0 16px; }
+  h3 { color: var(--tinta); font-size: 18px; margin: 24px 0 8px; }
+  ol, ul { padding-left: 24px; }
+  li { margin: 6px 0; }
+  code {
+    font-family: ui-monospace, "Cascadia Mono", Consolas, "Liberation Mono", monospace;
+    font-size: 15px;
+  }
+  code { background: var(--fundo); padding: 1px 5px; border-radius: 4px; }
+  .nota { color: var(--suave); font-size: 15px; }
+  footer { padding: 32px 0 48px; border-top: 1px solid var(--linha); text-align: center; color: var(--suave); font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="faixa"></div>
+<div class="conteudo">
+  <header>
+    <p class="empresa">OpenScience</p>
+    <h1>Anotador</h1>
+    <p class="chamada">
+      Marque, foto a foto, o que é café torrado e moído e o que é impureza, matéria estranha ou
+      elemento estranho. O programa separa as partículas da foto para você só clicar em cada uma.
+    </p>
+  </header>
+  <div class="download">
+    <div class="botoes">
+      <a class="botao principal" id="baixar-windows"
+         href="https://github.com/openscienceengineering/Anotador-Releases/releases/latest">
+        Baixar para Windows
+        <small>Windows 10 ou 11</small>
+      </a>
+    </div>
+    <p class="versao" id="versao">&nbsp;</p>
+    <div class="novidade" id="novidade" hidden></div>
+  </div>
+  <section id="instalar">
+    <h2>Como instalar</h2>
+    <div>
+      <ol>
+        <li>Abra o arquivo que você baixou.</li>
+        <li>
+          O Windows deve mostrar uma tela azul dizendo
+          <em>"O Windows protegeu o seu PC"</em>. Isso é normal com programas
+          novos e não quer dizer que haja algo errado. Clique em
+          <strong>Mais informações</strong> e depois em
+          <strong>Executar assim mesmo</strong>.
+        </li>
+        <li>
+          Siga o assistente de instalação. No fim, deixe marcado
+          <strong>Abrir o Anotador agora</strong>.
+        </li>
+      </ol>
+      <p>
+        O Anotador abre no seu navegador (Chrome ou Edge). Para abrir de novo depois, use o atalho
+        <strong>Anotador</strong> na Área de Trabalho ou no menu Iniciar.
+      </p>
+      <p>
+        Se você já tem o Anotador instalado, <strong>não precisa desinstalar
+        antes</strong>. Basta instalar por cima. As marcações que você salvou (os arquivos
+        <code>.json</code>) continuam onde você os guardou.
+      </p>
+      <p class="nota">Se o antivírus bloquear o arquivo, libere-o no próprio antivírus e tente de novo.</p>
+    </div>
+  </section>
+  <section id="atualizacoes">
+    <h2>Atualizações</h2>
+    <p>
+      O Anotador avisa sozinho quando sai uma versão nova. Ao abrir o programa,
+      aparece uma faixa no topo com o botão <strong>Baixar</strong>; é só
+      baixar e instalar por cima. Se o computador estiver sem internet, nada aparece e o
+      programa funciona normalmente.
+    </p>
+    <p>O botão <strong>Depois</strong> esconde o aviso daquela versão. Quando sair a próxima, você é avisado de novo.</p>
+    <p>
+      Precisa voltar para uma versão anterior? Todas continuam disponíveis
+      <a href="https://github.com/openscienceengineering/Anotador-Releases/releases">nesta lista</a>.
+      Baixe a que você quer e instale por cima da atual. Suas marcações salvas não são afetadas.
+    </p>
+  </section>
+  <section id="problemas">
+    <h2>Se algo der errado</h2>
+    <p>Fale com a OpenScience e mande junto:</p>
+    <ol>
+      <li><strong>O número da versão</strong>, que aparece no topo da janela do Anotador, ao lado do nome (por exemplo, <em>v1.0.0</em>).</li>
+      <li>Um print da tela e o que você estava fazendo. Se o programa não abrir, mande também o arquivo <code>anotador.log</code>, que fica na pasta <code>%LOCALAPPDATA%\OpenScience\Anotador</code> (cole esse caminho na barra de endereços do Explorador de Arquivos).</li>
+    </ol>
+  </section>
+  <footer>
+    Anotador · © OpenScience
+  </footer>
+</div>
+<script>
+(function () {
+  var LISTA = "https://github.com/openscienceengineering/Anotador-Releases/releases";
+  // O botão aponta para o mesmo arquivo que o aviso de atualização do app
+  // oferece: o manifesto fica neste mesmo site. Se a leitura falhar, o
+  // botão continua levando à página da versão mais recente.
+  function carregar(manifesto, idBotao) {
+    return fetch(manifesto, { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (m) {
+        // só aceita instalador publicado neste mesmo repositório; qualquer outro endereço é ignorado
+        if (m.url && String(m.url).indexOf("https://github.com/openscienceengineering/Anotador-Releases/releases/download/") === 0) {
+          document.getElementById(idBotao).href = m.url;
+        }
+        return m;
+      });
+  }
+  carregar("versao.json", "baixar-windows").then(function (m) {
+    if (!m || !m.version) return;
+    var v = m.version;
+    var notas = LISTA + "/tag/v" + encodeURIComponent(v);
+    document.getElementById("versao").innerHTML =
+      "Versão " + escapar(v) + " · <a href=\"" + notas + "\">o que mudou</a>";
+    if (m.notes) {
+      var caixa = document.getElementById("novidade");
+      caixa.innerHTML = "<strong>Novidade desta versão:</strong> " + escapar(m.notes);
+      caixa.hidden = false;
+    }
+  }).catch(function () { /* sem manifesto: o botao continua levando a versao mais recente */ });
+  function escapar(t) {
+    return String(t).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c];
+    });
+  }
+})();
+</script>
+</body>
+</html>
